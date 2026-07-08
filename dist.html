@@ -1,0 +1,2993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ADIRA & ASSOCIATES - Premium Law & Compliance consulting firm. Empowering entrepreneurial visions with legal precision, business registration, startup legal advisory, corporate law, and GST compliance.">
+    <meta name="keywords" content="Corporate Law, Startup Legal Advisory, Compliance Management, Contract Drafting, Intellectual Property, GST, Tax Compliance, Business Registration, Litigation Support, ADIRA & ASSOCIATES">
+    <meta name="author" content="ADIRA & ASSOCIATES">
+    <meta name="robots" content="index, follow">
+    <title>ADIRA & ASSOCIATES | Law & Compliance Consulting Firm</title>
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="ADIRA & ASSOCIATES | Law & Compliance Consulting">
+    <meta property="og:description" content="Empowering Entrepreneurial Visions with Legal Precision. Top-tier corporate law and compliance consulting.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://adiralaw.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Embedded Stylesheet (from styles.css) -->
+    <style>
+/* ==========================================================================
+   ADIRA & ASSOCIATES - PREMIUM LUXURY THEME
+   Core Stylesheet - Vanilla CSS3
+   ========================================================================== */
+
+/* Design Tokens & Custom Properties */
+:root {
+    --primary-orange: #FF7A00;
+    --primary-orange-glow: rgba(255, 122, 0, 0.3);
+    --primary-orange-dim: rgba(255, 122, 0, 0.1);
+    --bg-black: #050505;
+    --bg-pure-black: #000000;
+    --bg-card: rgba(18, 18, 18, 0.6);
+    --bg-card-hover: rgba(26, 26, 26, 0.8);
+    
+    --text-white: #FFFFFF;
+    --text-light-gray: #E0E0E0;
+    --text-muted-gray: #8F8F8F;
+    
+    --border-glass: rgba(255, 122, 0, 0.15);
+    --border-glass-hover: rgba(255, 122, 0, 0.5);
+    --border-light: rgba(255, 255, 255, 0.1);
+    
+    --font-heading: 'Cinzel', Georgia, serif;
+    --font-body: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-fast: all 0.2s ease-in-out;
+}
+
+/* ==========================================================================
+   1. RESET & BASE ELEMENTS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    background-color: var(--bg-black);
+    color: var(--text-white);
+    font-family: var(--font-body);
+}
+
+body {
+    overflow-x: hidden;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-black);
+}
+::-webkit-scrollbar-thumb {
+    background: #222;
+    border-radius: 4px;
+    border: 2px solid var(--bg-black);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-orange);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--transition-fast);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    background: none;
+    cursor: pointer;
+    outline: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Section Common Layouts */
+section {
+    padding: 100px 0;
+    position: relative;
+}
+
+/* Section Header Typography */
+.section-label {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-orange);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: inline-block;
+    text-shadow: 0 0 10px var(--primary-orange-glow);
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--text-white);
+    margin-bottom: 24px;
+}
+
+.center-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 60px auto;
+}
+
+.header-line {
+    width: 60px;
+    height: 2px;
+    background-color: var(--primary-orange);
+    margin: 16px auto 0 auto;
+    box-shadow: 0 0 8px var(--primary-orange);
+}
+
+/* ==========================================================================
+   2. BUTTONS & CTAS
+   ========================================================================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 4px;
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background-color: var(--primary-orange);
+    color: var(--text-white);
+    box-shadow: 0 4px 15px rgba(255, 122, 0, 0.2);
+    border: 1px solid var(--primary-orange);
+}
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--primary-orange);
+    box-shadow: 0 6px 25px rgba(255, 122, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--text-white);
+    border: 1px solid var(--border-light);
+}
+.btn-outline:hover {
+    border-color: var(--primary-orange);
+    background-color: var(--primary-orange-dim);
+    color: var(--primary-orange);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 122, 0, 0.15);
+}
+
+.btn-sm {
+    padding: 10px 20px;
+    font-size: 0.8rem;
+}
+
+/* ==========================================================================
+   3. LOADING ANIMATION SCREEN
+   ========================================================================== */
+.loader-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-pure-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.6s ease;
+}
+
+.loader-content {
+    text-align: center;
+}
+
+.loader-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    color: var(--text-white);
+    margin-bottom: 5px;
+    animation: textGlow 2s infinite alternate;
+}
+
+.loader-subtitle {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 0.4em;
+    color: var(--primary-orange);
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.loader-bar-bg {
+    width: 150px;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 0 auto;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.loader-bar {
+    width: 0%;
+    height: 100%;
+    background-color: var(--primary-orange);
+    animation: fillBar 1.5s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+    box-shadow: 0 0 8px var(--primary-orange);
+}
+
+@keyframes fillBar {
+    0% { width: 0%; }
+    100% { width: 100%; }
+}
+
+@keyframes textGlow {
+    0% { text-shadow: 0 0 10px rgba(255, 122, 0, 0); }
+    100% { text-shadow: 0 0 20px rgba(255, 122, 0, 0.6); }
+}
+
+/* ==========================================================================
+   4. STICKY NAVIGATION BAR
+   ========================================================================== */
+.navbar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 30px 0;
+    transition: var(--transition-smooth);
+}
+
+.navbar-container.scrolled {
+    padding: 15px 0;
+    background-color: rgba(5, 5, 5, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 122, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.nav-logo {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: var(--text-white);
+}
+
+.logo-amp {
+    color: var(--primary-orange);
+}
+
+.nav-links-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-link {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-light-gray);
+    letter-spacing: 0.05em;
+    position: relative;
+    padding: 6px 0;
+}
+
+.nav-link:hover, 
+.nav-link.active {
+    color: var(--primary-orange);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 1px;
+    background-color: var(--primary-orange);
+    transition: var(--transition-fast);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border: 1px solid var(--primary-orange);
+    color: var(--text-white);
+    background-color: transparent;
+    border-radius: 4px;
+    transition: var(--transition-smooth);
+}
+
+.nav-btn:hover {
+    background-color: var(--primary-orange);
+    box-shadow: 0 4px 15px var(--primary-orange-glow);
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    z-index: 1010;
+}
+
+.menu-toggle .bar {
+    width: 100%;
+    height: 2px;
+    background-color: var(--text-white);
+    transition: var(--transition-smooth);
+}
+
+/* ==========================================================================
+   5. HERO SECTION (LADEN WITH GLOWS)
+   ========================================================================== */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-black);
+    overflow: hidden;
+    padding: 0;
+}
+
+/* Ambient Radial Glows */
+.hero-glow-1 {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    top: -200px;
+    right: -100px;
+    background: radial-gradient(circle, rgba(255, 122, 0, 0.12) 0%, rgba(255, 122, 0, 0) 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero-glow-2 {
+    position: absolute;
+    width: 800px;
+    height: 800px;
+    bottom: -300px;
+    left: -200px;
+    background: radial-gradient(circle, rgba(255, 122, 0, 0.08) 0%, rgba(255, 122, 0, 0) 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Abstract Grid Overlay */
+.hero-grid-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.01) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.01) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: center;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.hero-content-wrapper {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 900px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 18px;
+    background-color: rgba(255, 122, 0, 0.08);
+    border: 1px solid rgba(255, 122, 0, 0.25);
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: var(--primary-orange);
+    margin-bottom: 24px;
+    box-shadow: 0 0 15px rgba(255, 122, 0, 0.05);
+}
+
+.badge-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: var(--primary-orange);
+    margin: 0 10px;
+    box-shadow: 0 0 6px var(--primary-orange);
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    color: var(--text-white);
+    margin-bottom: 24px;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--text-light-gray);
+    margin-bottom: 40px;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-ctas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Mouse Scroll Indicator */
+.hero-scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 10;
+    opacity: 0.7;
+    animation: floatIndicator 2s infinite ease-in-out;
+}
+
+.mouse-icon {
+    width: 24px;
+    height: 40px;
+    border: 2px solid var(--text-muted-gray);
+    border-radius: 12px;
+    position: relative;
+}
+
+.mouse-wheel {
+    width: 4px;
+    height: 8px;
+    background-color: var(--primary-orange);
+    border-radius: 2px;
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: scrollWheel 1.5s infinite ease-in-out;
+}
+
+.scroll-text {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--text-muted-gray);
+    text-transform: uppercase;
+}
+
+@keyframes scrollWheel {
+    0% { opacity: 1; top: 6px; }
+    50% { opacity: 0.5; top: 15px; }
+    100% { opacity: 0; top: 22px; }
+}
+
+@keyframes floatIndicator {
+    0%, 100% { transform: translate(-50%, 0); }
+    50% { transform: translate(-50%, -8px); }
+}
+
+/* ==========================================================================
+   6. ABOUT US SECTION
+   ========================================================================== */
+.section-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.about-description {
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: var(--text-light-gray);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.about-features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.about-feat-item {
+    border-left: 2px solid var(--primary-orange);
+    padding-left: 20px;
+}
+
+.about-feat-num {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--primary-orange);
+    line-height: 1.1;
+    margin-bottom: 4px;
+}
+
+.about-feat-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted-gray);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.about-quote {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-glass);
+    border-left: 3px solid var(--primary-orange);
+    padding: 24px;
+    border-radius: 0 8px 8px 0;
+    backdrop-filter: blur(10px);
+}
+
+.about-quote p {
+    font-style: italic;
+    color: var(--text-light-gray);
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.about-quote cite {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--primary-orange);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* Image styling */
+.about-image-wrapper {
+    position: relative;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+.about-image-glow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 20px;
+    left: 20px;
+    background: radial-gradient(circle, rgba(255, 122, 0, 0.15) 0%, rgba(0,0,0,0) 80%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.image-border-box {
+    border: 1px solid var(--border-glass);
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.01);
+    border-radius: 4px;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.about-image {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 2px;
+    filter: grayscale(20%) brightness(90%);
+    transition: var(--transition-smooth);
+}
+
+.about-image-wrapper:hover .about-image {
+    filter: grayscale(0%) brightness(100%);
+    transform: scale(1.02);
+}
+
+.floating-badge-years {
+    position: absolute;
+    bottom: -10px;
+    left: -20px;
+    background: rgba(5, 5, 5, 0.8);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--primary-orange);
+    padding: 20px 24px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    z-index: 10;
+}
+
+.badge-num {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary-orange);
+    line-height: 1;
+}
+
+.badge-txt {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-white);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    max-width: 100px;
+}
+
+/* ==========================================================================
+   7. PRACTICE AREAS / SERVICES (GLASSMORPHISM CARDS)
+   ========================================================================== */
+.services-section {
+    background-color: var(--bg-pure-black);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.service-card {
+    background: var(--bg-card);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-glass);
+    border-radius: 8px;
+    padding: 40px 30px;
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-glow {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 122, 0, 0.04) 0%, rgba(255, 122, 0, 0) 50%);
+    pointer-events: none;
+    transition: var(--transition-smooth);
+    opacity: 0;
+}
+
+.service-card:hover .card-glow {
+    opacity: 1;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--border-glass-hover);
+    box-shadow: 0 12px 40px rgba(255, 122, 0, 0.15);
+    background: var(--bg-card-hover);
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(255, 122, 0, 0.05);
+    border: 1px solid rgba(255, 122, 0, 0.15);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-orange);
+    margin-bottom: 28px;
+    transition: var(--transition-smooth);
+}
+
+.service-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.service-card:hover .service-icon {
+    background-color: var(--primary-orange);
+    color: var(--text-white);
+    box-shadow: 0 0 15px var(--primary-orange-glow);
+    border-color: var(--primary-orange);
+}
+
+.service-card-title {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text-white);
+}
+
+.service-card-desc {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: var(--text-light-gray);
+    line-height: 1.6;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.service-card-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-orange);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: auto;
+}
+
+.arrow-icon {
+    width: 14px;
+    height: 14px;
+    transition: transform 0.3s ease;
+}
+
+.service-card-btn:hover {
+    color: var(--text-white);
+}
+
+.service-card-btn:hover .arrow-icon {
+    transform: translateX(5px);
+}
+
+/* ==========================================================================
+   8. WHY CHOOSE US
+   ========================================================================== */
+.why-us-section {
+    background-color: var(--bg-black);
+}
+
+.why-us-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.why-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    padding: 40px 30px;
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+.why-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary-orange);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: var(--transition-smooth);
+    box-shadow: 0 0 8px var(--primary-orange);
+}
+
+.why-card:hover::before {
+    transform: scaleX(1);
+}
+
+.why-card:hover {
+    border-color: var(--border-glass-hover);
+    box-shadow: 0 10px 35px rgba(255, 122, 0, 0.08);
+    transform: translateY(-4px);
+    background-color: var(--bg-card-hover);
+}
+
+.why-icon {
+    color: var(--primary-orange);
+    margin-bottom: 24px;
+}
+
+.why-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.why-title {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text-white);
+}
+
+.why-desc {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--text-muted-gray);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   9. SUCCESS METRICS SECTION (COUNTER)
+   ========================================================================== */
+.metrics-section {
+    background: linear-gradient(180deg, var(--bg-black) 0%, var(--bg-pure-black) 100%);
+    padding: 60px 0;
+    border-top: 1px solid var(--border-glass);
+    border-bottom: 1px solid var(--border-glass);
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.metric-item {
+    position: relative;
+}
+
+.metric-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: -15px;
+    top: 20%;
+    height: 60%;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--border-glass), transparent);
+}
+
+.metric-number {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--primary-orange);
+    line-height: 1.1;
+    margin-bottom: 8px;
+    text-shadow: 0 0 15px rgba(255, 122, 0, 0.2);
+}
+
+.metric-label {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted-gray);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* ==========================================================================
+   10. TESTIMONIALS SECTION (SLIDER CAROUSEL)
+   ========================================================================== */
+.testimonials-section {
+    background-color: var(--bg-pure-black);
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carousel-wrapper {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    width: 100%;
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 10px;
+}
+
+.testimonial-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-glass);
+    border-radius: 8px;
+    padding: 50px 60px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    position: relative;
+}
+
+.testimonial-rating {
+    color: var(--primary-orange);
+    font-size: 1.25rem;
+    margin-bottom: 24px;
+    letter-spacing: 2px;
+}
+
+.testimonial-text {
+    font-size: 1.3rem;
+    font-weight: 300;
+    line-height: 1.8;
+    color: var(--text-light-gray);
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.testimonial-profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 122, 0, 0.15);
+    border: 1px solid var(--primary-orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--primary-orange);
+    font-size: 1.1rem;
+}
+
+.profile-info {
+    text-align: left;
+}
+
+.profile-name {
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-white);
+}
+
+.profile-meta {
+    font-size: 0.8rem;
+    color: var(--text-muted-gray);
+}
+
+/* Controls */
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--border-glass);
+    background-color: rgba(5,5,5,0.7);
+    color: var(--primary-orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition-fast);
+    z-index: 10;
+}
+
+.carousel-control svg {
+    width: 18px;
+    height: 18px;
+}
+
+.carousel-control:hover {
+    background-color: var(--primary-orange);
+    color: var(--text-white);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 12px var(--primary-orange-glow);
+}
+
+.carousel-control.prev {
+    left: 0;
+}
+
+.carousel-control.next {
+    right: 0;
+}
+
+/* Indicators */
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.indicator-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #222;
+    transition: var(--transition-fast);
+}
+
+.indicator-dot.active {
+    background-color: var(--primary-orange);
+    transform: scale(1.2);
+    box-shadow: 0 0 8px var(--primary-orange);
+}
+
+/* ==========================================================================
+   11. FAQ SECTION (ACCORDION STYLE)
+   ========================================================================== */
+.faq-section {
+    background-color: var(--bg-black);
+}
+
+.accordion-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.accordion-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    margin-bottom: 16px;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: var(--transition-smooth);
+}
+
+.accordion-item:hover {
+    border-color: var(--border-glass);
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 24px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    color: var(--text-white);
+}
+
+.accordion-question {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding-right: 20px;
+}
+
+.accordion-icon {
+    width: 16px;
+    height: 16px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.accordion-icon .icon-line-1,
+.accordion-icon .icon-line-2 {
+    position: absolute;
+    background-color: var(--primary-orange);
+    transition: transform 0.3s ease;
+}
+
+.accordion-icon .icon-line-1 {
+    width: 100%;
+    height: 2px;
+    top: 7px;
+    left: 0;
+}
+
+.accordion-icon .icon-line-2 {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: 7px;
+}
+
+.accordion-body {
+    height: 0;
+    overflow: hidden;
+    transition: height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.accordion-content {
+    padding: 0 30px 24px 30px;
+    color: var(--text-light-gray);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    font-weight: 300;
+}
+
+/* Active Accordion Item Styles */
+.accordion-item.active {
+    border-color: var(--border-glass-hover);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.accordion-item.active .accordion-icon .icon-line-2 {
+    transform: rotate(90deg);
+    opacity: 0;
+}
+
+.accordion-item.active .accordion-icon .icon-line-1 {
+    transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   12. CONTACT SECTION & INTERACTIVE FORM
+   ========================================================================== */
+.contact-section {
+    background-color: var(--bg-black);
+}
+
+.contact-desc {
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: var(--text-light-gray);
+    margin-bottom: 40px;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.detail-icon {
+    width: 48px;
+    height: 48px;
+    background-color: var(--primary-orange-dim);
+    border: 1px solid rgba(255, 122, 0, 0.15);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-orange);
+    flex-shrink: 0;
+}
+
+.detail-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.detail-content h4 {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--primary-orange);
+    margin-bottom: 4px;
+}
+
+.detail-content p {
+    font-size: 1rem;
+    color: var(--text-light-gray);
+    line-height: 1.5;
+}
+
+.contact-wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #25D366;
+    color: var(--text-white);
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition-smooth);
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.2);
+}
+
+.contact-wa-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+.contact-wa-btn:hover {
+    background-color: #1ebd58;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* Contact Form UI */
+.contact-form-wrapper {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-glass);
+    border-radius: 8px;
+    padding: 50px 40px;
+    position: relative;
+    backdrop-filter: blur(10px);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row.flex-row {
+    flex-direction: row;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.form-group.half-width {
+    width: 50%;
+}
+
+.form-group label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: var(--text-light-gray);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.form-group input,
+.form-group textarea {
+    background-color: rgba(5,5,5,0.7);
+    border: 1px solid var(--border-light);
+    padding: 14px 18px;
+    border-radius: 4px;
+    color: var(--text-white);
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: var(--transition-fast);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-orange);
+    outline: none;
+    box-shadow: 0 0 10px rgba(255, 122, 0, 0.15);
+}
+
+.form-submit-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.form-submit-row button {
+    flex: 1;
+}
+
+/* Validation Styling */
+.form-group.error input,
+.form-group.error textarea {
+    border-color: #D32F2F;
+}
+
+.error-msg {
+    font-size: 0.75rem;
+    color: #D32F2F;
+    margin-top: 6px;
+    font-weight: 500;
+    display: none;
+}
+
+.form-group.error .error-msg {
+    display: block;
+}
+
+/* Form Success Overlay */
+.form-success-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(5,5,5,0.95);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    z-index: 20;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.form-success-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.success-box {
+    text-align: center;
+    max-width: 320px;
+}
+
+.success-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--primary-orange-dim);
+    border: 2px solid var(--primary-orange);
+    color: var(--primary-orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0 auto 24px auto;
+    box-shadow: 0 0 15px var(--primary-orange-glow);
+}
+
+.success-box h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.success-box p {
+    font-size: 0.9rem;
+    color: var(--text-light-gray);
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   13. FLOATING WHATSAPP & BACK TO TOP BUTTONS
+   ========================================================================== */
+.floating-whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #25D366;
+    color: var(--text-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    transition: var(--transition-smooth);
+}
+
+.floating-whatsapp svg {
+    width: 30px;
+    height: 30px;
+}
+
+.floating-whatsapp:hover {
+    background-color: #1ebd58;
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: rgba(5,5,5,0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border-glass);
+    color: var(--primary-orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 998;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: var(--transition-smooth);
+}
+
+.back-to-top svg {
+    width: 18px;
+    height: 18px;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background-color: var(--primary-orange);
+    color: var(--text-white);
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 15px var(--primary-orange-glow);
+}
+
+/* ==========================================================================
+   14. FOOTER SECTION
+   ========================================================================== */
+.footer-container {
+    background-color: var(--bg-pure-black);
+    border-top: 1px solid var(--primary-orange);
+    padding: 80px 0 30px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: var(--text-white);
+    margin-bottom: 20px;
+}
+
+.footer-tagline {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: var(--text-light-gray);
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.footer-values {
+    display: flex;
+    align-items: center;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    color: var(--primary-orange);
+}
+
+.value-dot {
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background-color: var(--primary-orange);
+    margin: 0 8px;
+}
+
+.footer-nav h4,
+.footer-connect h4 {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    color: var(--primary-orange);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.footer-nav ul {
+    list-style: none;
+}
+
+.footer-nav ul li {
+    margin-bottom: 12px;
+}
+
+.footer-nav ul li a {
+    font-size: 0.9rem;
+    color: var(--text-muted-gray);
+    font-weight: 300;
+}
+
+.footer-nav ul li a:hover {
+    color: var(--primary-orange);
+    padding-left: 4px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.social-icons a {
+    width: 38px;
+    height: 38px;
+    border-radius: 4px;
+    border: 1px solid var(--border-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-light-gray);
+    transition: var(--transition-fast);
+}
+
+.social-icons a svg {
+    width: 16px;
+    height: 16px;
+}
+
+.social-icons a:hover {
+    border-color: var(--primary-orange);
+    color: var(--primary-orange);
+    box-shadow: 0 0 10px rgba(255, 122, 0, 0.15);
+    background-color: var(--primary-orange-dim);
+}
+
+.footer-email,
+.footer-phone {
+    font-size: 0.9rem;
+    color: var(--text-muted-gray);
+    margin-bottom: 8px;
+}
+
+.footer-email a,
+.footer-phone a {
+    color: var(--text-light-gray);
+}
+
+.footer-email a:hover,
+.footer-phone a:hover {
+    color: var(--primary-orange);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border-light);
+    padding-top: 30px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+    color: var(--text-muted-gray);
+}
+
+/* ==========================================================================
+   15. INTERSECTION OBSERVER SCROLL REVEALS
+   ========================================================================== */
+.reveal-fade,
+.reveal-fade-up,
+.reveal-left,
+.reveal-right {
+    opacity: 0;
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), 
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform, opacity;
+}
+
+.reveal-fade-up {
+    transform: translateY(40px);
+}
+
+.reveal-left {
+    transform: translateX(-40px);
+}
+
+.reveal-right {
+    transform: translateX(40px);
+}
+
+/* Revealed State */
+.revealed {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* ==========================================================================
+   16. MEDIA BREAKPOINTS (RESPONSIVE)
+   ========================================================================== */
+
+/* Medium Devices (Tablets, max 1024px) */
+@media screen and (max-width: 1024px) {
+    .section-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .why-us-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+    
+    .about-image-wrapper {
+        padding-right: 0;
+        margin-top: 20px;
+    }
+    
+    .about-image {
+        height: 380px;
+    }
+}
+
+/* Small Devices (Mobiles, max 768px) */
+@media screen and (max-width: 768px) {
+    section {
+        padding: 60px 0;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .hero-badge {
+        font-size: 0.65rem;
+        letter-spacing: 0.15em;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    /* Navigation Hamburger System */
+    .menu-toggle {
+        display: flex;
+    }
+    
+    .nav-links-wrapper {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background-color: #0c0c0c;
+        border-left: 1px solid var(--border-glass);
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 40px;
+        gap: 24px;
+        transition: var(--transition-smooth);
+        z-index: 1005;
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8);
+    }
+    
+    .nav-links-wrapper.active {
+        right: 0;
+    }
+    
+    .nav-link {
+        font-size: 1.1rem;
+        width: 100%;
+    }
+    
+    .desktop-only {
+        display: none;
+    }
+    
+    .nav-btn-mobile {
+        display: block;
+        margin-top: 10px;
+        text-align: center;
+        width: 100%;
+    }
+    
+    /* Hamburger Active Transitions */
+    .menu-toggle.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .menu-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .menu-toggle.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    
+    /* Metrics section vertical stacked */
+    .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 20px;
+    }
+    
+    .metric-item:nth-child(even)::after {
+        display: none;
+    }
+    
+    .metric-number {
+        font-size: 2.5rem;
+    }
+    
+    .testimonial-card {
+        padding: 40px 30px;
+    }
+    
+    .testimonial-text {
+        font-size: 1.1rem;
+    }
+    
+    .form-row.flex-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+    
+    .form-group.half-width {
+        width: 100%;
+    }
+    
+    .contact-form-wrapper {
+        padding: 40px 24px;
+    }
+    
+    .form-submit-row {
+        flex-direction: column;
+    }
+    
+    .floating-whatsapp {
+        bottom: 20px;
+        right: 20px;
+        width: 48px;
+        height: 48px;
+    }
+    
+    .floating-whatsapp svg {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .back-to-top {
+        bottom: 80px;
+        right: 20px;
+        width: 38px;
+        height: 38px;
+    }
+}
+
+/* Extra Small Devices (Mobiles, max 480px) */
+@media screen and (max-width: 480px) {
+    .metrics-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .metric-item::after {
+        display: none;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .why-us-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-ctas {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Premium Loader -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <h1 class="loader-title">ADIRA</h1>
+            <p class="loader-subtitle">LAW & COMPLIANCE</p>
+            <div class="loader-bar-bg">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-container" id="navbar">
+        <div class="navbar-wrapper">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">ADIRA <span class="logo-amp">&amp;</span> ASSOCIATES</span>
+            </a>
+            
+            <nav class="nav-links-wrapper" id="nav-links">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Practice Areas</a>
+                <a href="#why-us" class="nav-link">Why Choose Us</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-btn nav-btn-mobile">Book Consultation</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="nav-btn desktop-only">Book Consultation</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <!-- Glow Overlay Backgrounds -->
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
+        <div class="hero-grid-overlay"></div>
+        
+        <div class="hero-content-wrapper container">
+            <div class="hero-badge reveal-fade">
+                <span>LAW</span>
+                <span class="badge-dot"></span>
+                <span>COMPLIANCE</span>
+                <span class="badge-dot"></span>
+                <span>EXCELLENCE</span>
+            </div>
+            
+            <h1 class="hero-title reveal-fade-up">ADIRA &amp; ASSOCIATES</h1>
+            
+            <p class="hero-subtitle reveal-fade-up">
+                Empowering Entrepreneurial Visions with Legal Precision
+            </p>
+            
+            <div class="hero-ctas reveal-fade-up">
+                <a href="#contact" class="btn btn-primary">Book Consultation</a>
+                <a href="#contact" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <span class="mouse-icon">
+                <span class="mouse-wheel"></span>
+            </span>
+            <span class="scroll-text">Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section container" id="about">
+        <div class="section-grid">
+            <div class="about-content reveal-left">
+                <div class="section-label">WHO WE ARE</div>
+                <h2 class="section-title">Legal Architecture for Modern Business</h2>
+                <p class="about-description">
+                    ADIRA &amp; ASSOCIATES is a premium law and compliance consulting firm helping startups, entrepreneurs, SMEs, and corporations navigate complex regulatory ecosystems. We deliver robust legal, regulatory, and business compliance solutions tailored to enable growth, manage risks, and ensure corporate excellence.
+                </p>
+                
+                <div class="about-features-grid">
+                    <div class="about-feat-item">
+                        <div class="about-feat-num" data-target="100">0%</div>
+                        <div class="about-feat-label">Regulatory Integrity</div>
+                    </div>
+                    <div class="about-feat-item">
+                        <div class="about-feat-num" data-target="98">0%</div>
+                        <div class="about-feat-label">Success Rate</div>
+                    </div>
+                </div>
+
+                <div class="about-quote">
+                    <p>"Compliance is not a barrier; it is the blueprint for scale."</p>
+                    <cite>— Corporate Practice Lead, Adira &amp; Associates</cite>
+                </div>
+            </div>
+            
+            <div class="about-image-wrapper reveal-right">
+                <div class="about-image-glow"></div>
+                <div class="image-border-box">
+                    <img id="about-img" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="ADIRA & ASSOCIATES Office" class="about-image">
+                </div>
+                <div class="floating-badge-years">
+                    <div class="badge-num" data-target="10">0</div>
+                    <div class="badge-txt">Years of Legal Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="center-header">
+                <div class="section-label">PRACTICE AREAS</div>
+                <h2 class="section-title">Our Legal &amp; Compliance Services</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- 1. Corporate Law -->
+                <div class="service-card reveal-fade-up">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                            <line x1="6" y1="6" x2="6.01" y2="6"/>
+                            <line x1="6" y1="18" x2="6.01" y2="18"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">Corporate Law</h3>
+                    <p class="service-card-desc">End-to-end corporate advisory, transaction structuring, board management, governance frameworks, and dispute resolution.</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- 2. Startup Legal Advisory -->
+                <div class="service-card reveal-fade-up" style="transition-delay: 0.1s;">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">Startup Legal Advisory</h3>
+                    <p class="service-card-desc">Founders' agreements, seed round term sheets, equity incentive plans (ESOPs), and specialized commercial agreements.</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- 3. Compliance Management -->
+                <div class="service-card reveal-fade-up" style="transition-delay: 0.2s;">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">Compliance Management</h3>
+                    <p class="service-card-desc">Ongoing corporate compliance, ROC filings, labor law updates, corporate audits, and comprehensive regulatory filing support.</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- 4. Contract Drafting -->
+                <div class="service-card reveal-fade-up" style="transition-delay: 0.3s;">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">Contract Drafting</h3>
+                    <p class="service-card-desc">Drafting and vetting of NDAs, vendor contracts, service level agreements, partnership deeds, and licensing terms.</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- 5. Intellectual Property -->
+                <div class="service-card reveal-fade-up">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M14.83 14.83a4 4 0 1 1 0-5.66"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">Intellectual Property</h3>
+                    <p class="service-card-desc">Trademark registration, copyright filing, patent advisory, brand protection strategies, and infringement defense.</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- 6. GST & Tax Compliance -->
+                <div class="service-card reveal-fade-up" style="transition-delay: 0.1s;">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23"/>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">GST &amp; Tax Compliance</h3>
+                    <p class="service-card-desc">Indirect tax advisory, GST filing, structuring and planning, representation services, and corporate tax returns.</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- 7. Business Registration -->
+                <div class="service-card reveal-fade-up" style="transition-delay: 0.2s;">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="8.5" cy="7" r="4"/>
+                            <line x1="20" y1="8" x2="20" y2="14"/>
+                            <line x1="23" y1="11" x2="17" y2="11"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">Business Registration</h3>
+                    <p class="service-card-desc">Incorporate Private Limiteds, LLPs, OPCs, Partnership firms, and procure essential business licenses (MSME, IEC, etc.).</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+
+                <!-- 8. Litigation Support -->
+                <div class="service-card reveal-fade-up" style="transition-delay: 0.3s;">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="6" cy="19" r="3"/>
+                            <circle cx="18" cy="19" r="3"/>
+                            <circle cx="12" cy="5" r="3"/>
+                            <path d="M12 8v11M6 16V9.5a2.5 2.5 0 0 1 5 0M18 16V9.5a2.5 2.5 0 0 0-5 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card-title">Litigation Support</h3>
+                    <p class="service-card-desc">Representation before tribunals and high courts, commercial disputes, debt recovery, and arbitration support.</p>
+                    <a href="#contact" class="service-card-btn">
+                        <span>Learn More</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us-section container" id="why-us">
+        <div class="center-header">
+            <div class="section-label">OUR VALUES</div>
+            <h2 class="section-title">Why Adira &amp; Associates</h2>
+            <div class="header-line"></div>
+        </div>
+
+        <div class="why-us-grid">
+            <!-- 1. Experienced Legal Experts -->
+            <div class="why-card reveal-fade-up">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <polyline points="9 11 11 13 15 9"/>
+                    </svg>
+                </div>
+                <h3 class="why-title">Experienced Legal Experts</h3>
+                <p class="why-desc">Our team comprises senior corporate attorneys and legal compliance analysts with deep knowledge of cross-border and corporate compliance structures.</p>
+            </div>
+
+            <!-- 2. Fast Compliance Solutions -->
+            <div class="why-card reveal-fade-up" style="transition-delay: 0.1s;">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                </div>
+                <h3 class="why-title">Fast Compliance Solutions</h3>
+                <p class="why-desc">Through digitized workflows and direct agent networks, we reduce the processing timeline of licenses, registries, and corporate compliance filings by up to 40%.</p>
+            </div>
+
+            <!-- 3. Transparent Consultation -->
+            <div class="why-card reveal-fade-up" style="transition-delay: 0.2s;">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        <line x1="8" y1="11" x2="14" y2="11"/>
+                    </svg>
+                </div>
+                <h3 class="why-title">Transparent Consultation</h3>
+                <p class="why-desc">No hidden legal billing, hourly traps, or unnecessary regulatory steps. We operate on upfront pricing models with complete clarity on regulatory outcomes.</p>
+            </div>
+
+            <!-- 4. Client-Centric Approach -->
+            <div class="why-card reveal-fade-up" style="transition-delay: 0.3s;">
+                <div class="why-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+                <h3 class="why-title">Client-Centric Approach</h3>
+                <p class="why-desc">We operate as your extended legal department. Dedicated corporate advisors ensure your strategic business targets align flawlessly with legal precision.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Metrics Section -->
+    <section class="metrics-section">
+        <div class="container">
+            <div class="metrics-grid">
+                <div class="metric-item reveal-fade-up">
+                    <div class="metric-number"><span class="counter" data-target="500">0</span>+</div>
+                    <div class="metric-label">Clients Served</div>
+                </div>
+                <div class="metric-item reveal-fade-up" style="transition-delay: 0.1s;">
+                    <div class="metric-number"><span class="counter" data-target="1000">0</span>+</div>
+                    <div class="metric-label">Compliance Projects</div>
+                </div>
+                <div class="metric-item reveal-fade-up" style="transition-delay: 0.2s;">
+                    <div class="metric-number"><span class="counter" data-target="98">0</span>%</div>
+                    <div class="metric-label">Client Satisfaction</div>
+                </div>
+                <div class="metric-item reveal-fade-up" style="transition-delay: 0.3s;">
+                    <div class="metric-number"><span class="counter" data-target="10">0</span>+</div>
+                    <div class="metric-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Carousel Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="center-header">
+                <div class="section-label">CLIENT REVIEWS</div>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <!-- Carousel Slider Container -->
+            <div class="carousel-container reveal-fade-up">
+                <div class="carousel-wrapper" id="carousel-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="carousel-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">"ADIRA &amp; ASSOCIATES helped us restructure our cross-border corporate structure seamlessly. Their attention to legal detail and understanding of business demands was outstanding. Our compliance workflow was handled flawlessly."</p>
+                            <div class="testimonial-profile">
+                                <div class="profile-pic">AS</div>
+                                <div class="profile-info">
+                                    <h4 class="profile-name">Ananya Sharma</h4>
+                                    <p class="profile-meta">Founder, Veda Tech Solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">"Incredible response rate. We engaged them for intellectual property and patent registrations, and they managed the entire ROC filing and regulatory process seamlessly, keeping us updated on every step. Highly recommended!"</p>
+                            <div class="testimonial-profile">
+                                <div class="profile-pic">RM</div>
+                                <div class="profile-info">
+                                    <h4 class="profile-name">Rahul Mehta</h4>
+                                    <p class="profile-meta">Director, Alt-Quantum Corp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">"As a startup scaling quickly, compliance management was our biggest risk. Adira &amp; Associates streamlined our employment contracts, MSME licenses, and GST filings. They have become our go-to legal partners."</p>
+                            <div class="testimonial-profile">
+                                <div class="profile-pic">VK</div>
+                                <div class="profile-info">
+                                    <h4 class="profile-name">Vikram Kulkarni</h4>
+                                    <p class="profile-meta">CEO, Zenith Logilink</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-control prev" id="carousel-prev" aria-label="Previous Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </button>
+                <button class="carousel-control next" id="carousel-next" aria-label="Next Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+
+                <!-- Carousel Indicators -->
+                <div class="carousel-indicators" id="carousel-indicators">
+                    <!-- Dots will be generated dynamically by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section container" id="faq">
+        <div class="center-header">
+            <div class="section-label">KNOWLEDGE BASE</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="header-line"></div>
+        </div>
+
+        <div class="accordion-container reveal-fade-up">
+            <!-- Accordion Item 1 -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span class="accordion-question">What legal services do you offer?</span>
+                    <span class="accordion-icon"><span class="icon-line-1"></span><span class="icon-line-2"></span></span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        We specialize in Corporate Law, Startup Legal Advisory, end-to-end Compliance Management, Contract Drafting and Negotiation, Intellectual Property Rights, GST and Corporate Tax compliance, Business Incorporation, and Litigation representation.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion Item 2 -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span class="accordion-question">How can startups benefit from legal compliance?</span>
+                    <span class="accordion-icon"><span class="icon-line-1"></span><span class="icon-line-2"></span></span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        Startups operating with early-stage compliance avoid structural tax penalties, protect proprietary IP, build valuation trust with prospective venture capitals, and secure critical operating licenses (e.g. MSME, Startup India registry) that reduce tax liabilities.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion Item 3 -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span class="accordion-question">How do I book a consultation?</span>
+                    <span class="accordion-icon"><span class="icon-line-1"></span><span class="icon-line-2"></span></span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        You can fill out the interactive contact form on our website to send an inquiry or directly schedule a digital meeting. Alternatively, you can click on our floating WhatsApp icon to chat directly with one of our client relations managers.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion Item 4 -->
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span class="accordion-question">What industries do you serve?</span>
+                    <span class="accordion-icon"><span class="icon-line-1"></span><span class="icon-line-2"></span></span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        We serve a highly diverse set of industries including FinTech, SaaS &amp; Software, E-Commerce, Logistics, Real Estate, Manufacturing, and Healthcare. Our custom legal solutions scale dynamically based on the regulatory profile of each domain.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Consultation Section -->
+    <section class="contact-section container" id="contact">
+        <div class="section-grid">
+            <div class="contact-info reveal-left">
+                <div class="section-label">GET IN TOUCH</div>
+                <h2 class="section-title">Schedule a Consultation with Our Counsel</h2>
+                <p class="contact-desc">
+                    Ready to safeguard your enterprise with structured compliance? Connect with our legal professionals to schedule a comprehensive assessment.
+                </p>
+
+                <div class="contact-details">
+                    <!-- Phone/WhatsApp -->
+                    <div class="detail-item">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Direct Hotline</h4>
+                            <p><a href="tel:+917038887046">+91 70388 87046</a></p>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="detail-item">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Email Correspondence</h4>
+                            <p><a href="mailto:contact@adiralaw.com">contact@adiralaw.com</a></p>
+                        </div>
+                    </div>
+
+                    <!-- Office Address -->
+                    <div class="detail-item">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Registered Office</h4>
+                            <p>Adira &amp; Associates, 4th Floor, Executive Heights, Senapati Bapat Road, Pune, Maharashtra 411016</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/7038887046" class="contact-wa-btn" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.704 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    <span>Message WhatsApp Relations</span>
+                </a>
+            </div>
+
+            <!-- Interactive Form -->
+            <div class="contact-form-wrapper reveal-right">
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="form-name">Full Name *</label>
+                            <input type="text" id="form-name" placeholder="E.g., Tanmay Rao" required>
+                            <span class="error-msg" id="name-error">Name is required</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row flex-row">
+                        <div class="form-group half-width">
+                            <label for="form-email">Corporate Email *</label>
+                            <input type="email" id="form-email" placeholder="E.g., tanmay@adhira.com" required>
+                            <span class="error-msg" id="email-error">Enter a valid corporate email</span>
+                        </div>
+                        <div class="form-group half-width">
+                            <label for="form-phone">Phone Number *</label>
+                            <input type="tel" id="form-phone" placeholder="E.g., 9876543210" required>
+                            <span class="error-msg" id="phone-error">Enter a valid 10-digit number</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="form-message">Brief Description of Legal / Compliance Need *</label>
+                            <textarea id="form-message" rows="5" placeholder="Describe corporate registration, contract vetting or tax filings query..." required></textarea>
+                            <span class="error-msg" id="message-error">Description is required</span>
+                        </div>
+                    </div>
+
+                    <div class="form-submit-row">
+                        <button type="submit" class="btn btn-primary" id="btn-submit-inquiry">Send Inquiry</button>
+                        <button type="button" class="btn btn-outline" id="btn-submit-consult">Schedule Consultation</button>
+                    </div>
+                </form>
+                
+                <!-- Success Message modal or overlay -->
+                <div class="form-success-overlay" id="form-success">
+                    <div class="success-box">
+                        <div class="success-icon">✓</div>
+                        <h3>Submission Successful</h3>
+                        <p>Our Corporate Relations Counsel will evaluate your query and reach out within 2 business hours.</p>
+                        <button class="btn btn-primary btn-sm" id="btn-success-close">Done</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/7038887046" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.704 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="footer-grid container">
+            <!-- Col 1: Logo & Tagline -->
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">ADIRA <span class="logo-amp">&amp;</span> ASSOCIATES</a>
+                <p class="footer-tagline">"Empowering Entrepreneurial Visions with Legal Precision"</p>
+                <div class="footer-values">
+                    <span>LAW</span>
+                    <span class="value-dot"></span>
+                    <span>COMPLIANCE</span>
+                    <span class="value-dot"></span>
+                    <span>EXCELLENCE</span>
+                </div>
+            </div>
+
+            <!-- Col 2: Quick Links -->
+            <div class="footer-nav">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#why-us">Why Choose Us</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Services -->
+            <div class="footer-nav">
+                <h4>SERVICES</h4>
+                <ul>
+                    <li><a href="#services">Corporate Law</a></li>
+                    <li><a href="#services">Startup Advisory</a></li>
+                    <li><a href="#services">Compliance Management</a></li>
+                    <li><a href="#services">Contract Drafting</a></li>
+                    <li><a href="#services">Tax &amp; GST Compliance</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Connect & Socials -->
+            <div class="footer-connect">
+                <h4>CONNECT</h4>
+                <div class="social-icons">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                </div>
+                <p class="footer-email">Email: <a href="mailto:contact@adiralaw.com">contact@adiralaw.com</a></p>
+                <p class="footer-phone">WhatsApp: <a href="tel:+917038887046">+91 70388 87046</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 ADIRA &amp; ASSOCIATES. All Rights Reserved. Designed for premium corporate representation.</p>
+        </div>
+    </footer>
+
+    <!-- App Logic Script (from app.js) -->
+    <script>
+/**
+ * ADIRA & ASSOCIATES - PREMIUM LEGAL PORTAL
+ * Interactive Application Scripts (ES6 Vanilla JS)
+ */
+
+document.addEventListener('DOMContentLoaded', () => {
+    
+    // ==========================================================================
+    // 1. PREMIUM LOADER SCREEN
+    // ==========================================================================
+    const loader = document.getElementById('loader');
+    if (loader) {
+        // Fast fade-out for sandbox validation
+        setTimeout(() => {
+            loader.style.opacity = '0';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 600);
+        }, 100);
+    }
+
+    // ==========================================================================
+    // 2. STICKY NAVBAR ON SCROLL
+    // ==========================================================================
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // ==========================================================================
+    // 3. MOBILE HAMBURGER MENU DRAWER
+    // ==========================================================================
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    const links = document.querySelectorAll('.nav-link');
+
+    if (menuToggle && navLinks) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu drawer when any navigation link is clicked
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+    }
+
+    // ==========================================================================
+    // 4. SCROLL REVEAL TRIGGERS (INTERSECTION OBSERVER)
+    // ==========================================================================
+    const revealElements = document.querySelectorAll('.reveal-fade, .reveal-fade-up, .reveal-left, .reveal-right');
+    
+    if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    } else {
+        revealElements.forEach(el => el.classList.add('revealed'));
+    }
+
+    // ==========================================================================
+    // 5. ACTIVE NAVIGATION SYNCING WITH SECTIONS
+    // ==========================================================================
+    const sections = document.querySelectorAll('section[id]');
+    
+    if ('IntersectionObserver' in window) {
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    links.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${id}` || (link.getAttribute('href') === '#' && id === 'home')) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, {
+            threshold: 0.5,
+            rootMargin: '-80px 0px -20% 0px'
+        });
+
+        sections.forEach(section => sectionObserver.observe(section));
+    }
+
+    // ==========================================================================
+    // 6. NUMERICAL COUNTER ANIMATIONS (SUCCESS METRICS & ABOUT)
+    // ==========================================================================
+    const counters = document.querySelectorAll('.counter, .badge-num, .about-feat-num');
+    
+    const startCounter = (el) => {
+        const target = parseInt(el.getAttribute('data-target'), 10);
+        const duration = 2000;
+        let startTime = null;
+
+        const animate = (currentTime) => {
+            if (!startTime) startTime = currentTime;
+            const progress = Math.min((currentTime - startTime) / duration, 1);
+            const value = Math.floor(progress * target);
+            
+            if (el.classList.contains('about-feat-num') && el.getAttribute('data-target') === '98') {
+                el.textContent = value + '%';
+            } else if (el.classList.contains('about-feat-num') && el.getAttribute('data-target') === '100') {
+                el.textContent = value + '%';
+            } else {
+                el.textContent = value;
+            }
+
+            if (progress < 1) {
+                requestAnimationFrame(animate);
+            } else {
+                el.textContent = target;
+                if (el.classList.contains('about-feat-num')) {
+                    el.textContent += '%';
+                }
+            }
+        };
+
+        requestAnimationFrame(animate);
+    };
+
+    if ('IntersectionObserver' in window) {
+        const counterObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    startCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+
+        counters.forEach(counter => counterObserver.observe(counter));
+    } else {
+        counters.forEach(counter => {
+            const target = counter.getAttribute('data-target');
+            counter.textContent = target + (counter.classList.contains('about-feat-num') ? '%' : '');
+        });
+    }
+
+    // ==========================================================================
+    // 7. TESTIMONIAL CAROUSEL SLIDER (PREMIUM ROTATION SYSTEM)
+    // ==========================================================================
+    const carouselWrapper = document.getElementById('carousel-wrapper');
+    const slides = document.querySelectorAll('.carousel-slide');
+    const prevBtn = document.getElementById('carousel-prev');
+    const nextBtn = document.getElementById('carousel-next');
+    const indicatorsContainer = document.getElementById('carousel-indicators');
+    
+    if (carouselWrapper && slides.length > 0) {
+        let currentIndex = 0;
+        let autoplayTimer = null;
+
+        slides.forEach((_, idx) => {
+            const dot = document.createElement('button');
+            dot.classList.add('indicator-dot');
+            if (idx === 0) dot.classList.add('active');
+            dot.setAttribute('aria-label', `Go to slide ${idx + 1}`);
+            dot.addEventListener('click', () => {
+                goToSlide(idx);
+                resetAutoplay();
+            });
+            indicatorsContainer.appendChild(dot);
+        });
+
+        const dots = document.querySelectorAll('.indicator-dot');
+
+        const updateCarousel = () => {
+            carouselWrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
+            dots.forEach((dot, idx) => {
+                dot.classList.toggle('active', idx === currentIndex);
+            });
+        };
+
+        const goToSlide = (index) => {
+            currentIndex = index;
+            updateCarousel();
+        };
+
+        const nextSlide = () => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            updateCarousel();
+        };
+
+        const prevSlide = () => {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            updateCarousel();
+        };
+
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            resetAutoplay();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            resetAutoplay();
+        });
+
+        let startX = 0;
+        let endX = 0;
+        
+        carouselWrapper.addEventListener('touchstart', (e) => {
+            startX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        carouselWrapper.addEventListener('touchend', (e) => {
+            endX = e.changedTouches[0].screenX;
+            handleSwipe();
+        }, { passive: true });
+
+        const handleSwipe = () => {
+            const threshold = 50;
+            if (startX - endX > threshold) {
+                nextSlide();
+                resetAutoplay();
+            } else if (endX - startX > threshold) {
+                prevSlide();
+                resetAutoplay();
+            }
+        };
+
+        const startAutoplay = () => {
+            autoplayTimer = setInterval(nextSlide, 5000);
+        };
+
+        const resetAutoplay = () => {
+            clearInterval(autoplayTimer);
+            startAutoplay();
+        };
+
+        startAutoplay();
+    }
+
+    // ==========================================================================
+    // 8. FAQ ACCORDION TRANSITIONS (DYNAMIC HEIGHT COLLAPSE)
+    // ==========================================================================
+    const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+    accordionHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+            const item = header.parentElement;
+            const body = item.querySelector('.accordion-body');
+            const isActive = item.classList.contains('active');
+
+            document.querySelectorAll('.accordion-item').forEach(otherItem => {
+                if (otherItem !== item && otherItem.classList.contains('active')) {
+                    otherItem.classList.remove('active');
+                    otherItem.querySelector('.accordion-body').style.height = '0';
+                }
+            });
+
+            if (isActive) {
+                item.classList.remove('active');
+                body.style.height = '0';
+            } else {
+                item.classList.add('active');
+                body.style.height = body.scrollHeight + 'px';
+            }
+        });
+    });
+
+    window.addEventListener('resize', () => {
+        document.querySelectorAll('.accordion-item.active').forEach(activeItem => {
+            const body = activeItem.querySelector('.accordion-body');
+            body.style.height = body.querySelector('.accordion-content').scrollHeight + 'px';
+        });
+    });
+
+    // ==========================================================================
+    // 9. INTERACTIVE CONTACT FORM & CLIENT-SIDE VALIDATION
+    // ==========================================================================
+    const contactForm = document.getElementById('contact-form');
+    const successOverlay = document.getElementById('form-success');
+    const successClose = document.getElementById('btn-success-close');
+    const scheduleBtn = document.getElementById('btn-submit-consult');
+
+    const inputs = {
+        name: { el: document.getElementById('form-name'), err: document.getElementById('name-error') },
+        email: { el: document.getElementById('form-email'), err: document.getElementById('email-error') },
+        phone: { el: document.getElementById('form-phone'), err: document.getElementById('phone-error') },
+        message: { el: document.getElementById('form-message'), err: document.getElementById('message-error') }
+    };
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const phoneRegex = /^[6-9]\d{9}$/;
+
+    const validateField = (field, type) => {
+        const value = field.el.value.trim();
+        let isValid = true;
+
+        if (value === '') {
+            isValid = false;
+            field.err.textContent = 'This field is required';
+        } else if (type === 'email' && !emailRegex.test(value)) {
+            isValid = false;
+            field.err.textContent = 'Please enter a valid corporate email';
+        } else if (type === 'phone' && !phoneRegex.test(value)) {
+            isValid = false;
+            field.err.textContent = 'Please enter a valid 10-digit phone number';
+        }
+
+        if (!isValid) {
+            field.el.parentElement.classList.add('error');
+        } else {
+            field.el.parentElement.classList.remove('error');
+        }
+
+        return isValid;
+    };
+
+    Object.keys(inputs).forEach(key => {
+        const field = inputs[key];
+        let type = 'text';
+        if (key === 'email') type = 'email';
+        if (key === 'phone') type = 'phone';
+
+        field.el.addEventListener('input', () => {
+            validateField(field, type);
+        });
+        
+        field.el.addEventListener('blur', () => {
+            validateField(field, type);
+        });
+    });
+
+    const validateForm = () => {
+        const isNameValid = validateField(inputs.name, 'text');
+        const isEmailValid = validateField(inputs.email, 'email');
+        const isPhoneValid = validateField(inputs.phone, 'phone');
+        const isMsgValid = validateField(inputs.message, 'text');
+
+        return isNameValid && isEmailValid && isPhoneValid && isMsgValid;
+    };
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (validateForm()) {
+                showSuccessMessage();
+            }
+        });
+        
+        if (scheduleBtn) {
+            scheduleBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                if (validateForm()) {
+                    showSuccessMessage();
+                }
+            });
+        }
+    }
+
+    const showSuccessMessage = () => {
+        successOverlay.classList.add('active');
+        contactForm.reset();
+        Object.keys(inputs).forEach(key => {
+            inputs[key].el.parentElement.classList.remove('error');
+        });
+    };
+
+    if (successClose) {
+        successClose.addEventListener('click', () => {
+            successOverlay.classList.remove('active');
+        });
+    }
+
+    // ==========================================================================
+    // 10. BACK TO TOP SCROLL SYSTEM
+    // ==========================================================================
+    const backToTopBtn = document.getElementById('back-to-top');
+
+    if (backToTopBtn) {
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 600) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    }
+
+});
+    </script>
+</body>
+</html>
